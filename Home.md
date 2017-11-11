@@ -1,4 +1,3 @@
-* [Getting started](https://github.com/ImangazalievM/ReActiveAndroid/wiki)
 * [Creating models](https://github.com/ImangazalievM/ReActiveAndroid/wiki/Creating-models)
 * [Queries building](https://github.com/ImangazalievM/ReActiveAndroid/wiki/Queries-building)
 * [Transactions](https://github.com/ImangazalievM/ReActiveAndroid/wiki/Transactions)
